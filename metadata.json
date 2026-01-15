@@ -1,0 +1,7 @@
+{
+  "name": "IITM Timetable Pro",
+  "description": "A robust timetable generator for IIT Madras students. Parse course slots from text or images and export to PNG or Google Calendar.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
